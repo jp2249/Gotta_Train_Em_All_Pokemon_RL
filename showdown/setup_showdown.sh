@@ -49,6 +49,11 @@ else
     echo "WARNING: $PLUGIN not found; rollout workers need it." >&2
 fi
 
+CONFIG="$SHOWDOWN_DIR/config/config-example.js" "$CONFIG"
+sed -i.bak 's/^exports.repl = true;/exports.repl = false;/'
+"$CONFIG" && rm -f "$CONFIG.bak"
+
+
 # 4. Build.
 if [ "${SKIP_BUILD:-0}" != "1" ]; then
     echo "Installing Node packages and building (needs Node 22+) ..."
