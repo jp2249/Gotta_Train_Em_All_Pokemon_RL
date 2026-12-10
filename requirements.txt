@@ -1,0 +1,4 @@
+poke-env==0.15.0
+torch==2.14.1
+numpy==2.5.4
+ray[default]==2.59.0

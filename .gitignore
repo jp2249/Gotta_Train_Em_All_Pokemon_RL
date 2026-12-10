@@ -221,3 +221,48 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Environments ---
+.venv/
+venv/
+env/
+.env
+
+# --- Node / Pokémon Showdown (cloned by showdown/setup_showdown.sh, never committed) ---
+node_modules/
+showdown/pokemon-showdown/
+
+# --- Training outputs (large; attach checkpoints to a GitHub Release instead) ---
+outputs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+logs/
+*.log
+ray_results/
+
+# --- Build artifacts ---
+dist/
+*.tar.gz
+*.zip
+
+# --- Editor / OS ---
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# --- Local tool settings ---
+.claude/
+
+# Keep small result files (evaluation JSON, figures) tracked:
+!results/**/*.json
+!results/**/*.png
+!results/**/*.svg
