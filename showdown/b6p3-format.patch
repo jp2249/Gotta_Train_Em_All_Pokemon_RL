@@ -1,0 +1,19 @@
+diff --git a/config/formats.ts b/config/formats.ts
+index b6d1f05..bafda24 100644
+--- a/config/formats.ts
++++ b/config/formats.ts
+@@ -251,6 +251,14 @@ export const Formats: import('../sim/dex-formats').FormatList = [
+ 		bestOfDefault: true,
+ 		ruleset: ['Obtainable', 'Species Clause', 'Cancel Mod', 'Sleep Clause Mod', 'Illusion Level Mod', 'Level Clause Mod'],
+ 	},
++	{
++		name: "[Gen 9 Champions] Random Battle (B6P3)",
++		desc: `Random Battle teams of 6 with Team Preview; bring 3. Used for RL training.`,
++		mod: 'champions',
++		team: 'random',
++		bestOfDefault: true,
++		ruleset: ['[Gen 9 Champions] Random Battle', 'Team Preview', 'Picked Team Size = 3'],
++	},
+ 	{
+ 		name: "[Gen 9 Champions] OU",
+ 		mod: 'champions',
